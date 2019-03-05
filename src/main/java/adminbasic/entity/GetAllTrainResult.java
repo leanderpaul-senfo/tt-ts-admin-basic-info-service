@@ -1,23 +1,23 @@
-package adminbasic.domin.reuslt;
+package adminbasic.entity;
 
-import adminbasic.domin.bean.Station;
+import adminbasic.entity.TrainType;
 
 import java.util.List;
 
-public class GetAllStationResult {
+public class GetAllTrainResult {
 
     private boolean status;
 
     private String message;
 
-    private List<Station> stationList;
+    private List<TrainType> trainList;
 
-    public List<Station> getStationList() {
-        return stationList;
+    public List<TrainType> getTrainList() {
+        return trainList;
     }
 
-    public void setStationList(List<Station> stationList) {
-        this.stationList = stationList;
+    public void setTrainList(List<TrainType> trainList) {
+        this.trainList = trainList;
     }
 
     public boolean isStatus() {

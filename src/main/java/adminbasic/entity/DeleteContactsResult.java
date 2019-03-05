@@ -1,4 +1,4 @@
-package adminbasic.domin.reuslt;
+package adminbasic.entity;
 
 
 public class DeleteContactsResult {

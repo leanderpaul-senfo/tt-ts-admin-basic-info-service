@@ -1,6 +1,6 @@
-package adminbasic.domin.reuslt;
+package adminbasic.entity;
 
-import adminbasic.domin.info.PriceInfo;
+import adminbasic.entity.PriceInfo;
 
 public class ReturnSinglePriceConfigResult {
 

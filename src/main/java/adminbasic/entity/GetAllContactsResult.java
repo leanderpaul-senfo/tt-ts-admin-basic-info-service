@@ -1,6 +1,6 @@
-package adminbasic.domin.reuslt;
+package adminbasic.entity;
 
-import adminbasic.domin.bean.Contacts;
+import adminbasic.entity.Contacts;
 
 import java.util.ArrayList;
 

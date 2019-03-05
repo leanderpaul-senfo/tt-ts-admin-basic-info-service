@@ -1,16 +1,24 @@
-package adminbasic.domin.reuslt;
+package adminbasic.entity;
 
-import adminbasic.domin.bean.Config;
+import adminbasic.entity.Station;
 
 import java.util.List;
 
-public class GetAllConfigResult {
+public class GetAllStationResult {
 
     private boolean status;
 
     private String message;
 
-    private List<Config> configs;
+    private List<Station> stationList;
+
+    public List<Station> getStationList() {
+        return stationList;
+    }
+
+    public void setStationList(List<Station> stationList) {
+        this.stationList = stationList;
+    }
 
     public boolean isStatus() {
         return status;
@@ -26,14 +34,6 @@ public class GetAllConfigResult {
 
     public void setMessage(String message) {
         this.message = message;
-    }
-
-    public List<Config> getConfigs() {
-        return configs;
-    }
-
-    public void setConfigs(List<Config> configs) {
-        this.configs = configs;
     }
 
 

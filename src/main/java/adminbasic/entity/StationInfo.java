@@ -1,24 +1,14 @@
-package adminbasic.domin.bean;
+package adminbasic.entity;
 
-import javax.validation.Valid;
-import javax.validation.constraints.NotNull;
-
-
-public class Station {
+public class StationInfo {
 
     private String id;
 
-    @Valid
-    @NotNull
     private String name;
 
     private int stayTime;
 
     private String loginId;
-
-    public Station(){
-        //Default Constructor
-    }
 
     public String getLoginId() {
         return loginId;
@@ -28,16 +18,10 @@ public class Station {
         this.loginId = loginId;
     }
 
-    public Station(String id, String name) {
-        this.id = id;
-        this.name = name;
-    }
 
 
-    public Station(String id, String name, int stayTime) {
-        this.id = id;
-        this.name = name;
-        this.stayTime = stayTime;
+    public StationInfo(){
+
     }
 
     public String getId() {
@@ -63,4 +47,6 @@ public class Station {
     public void setStayTime(int stayTime) {
         this.stayTime = stayTime;
     }
+
+
 }

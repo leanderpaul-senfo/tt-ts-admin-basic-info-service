@@ -1,8 +1,8 @@
-package adminbasic.domin.reuslt;
+package adminbasic.entity;
 
-import adminbasic.domin.bean.Contacts;
+import adminbasic.entity.Contacts;
 
-public class AddContactsResult {
+public class ModifyContactsResult {
 
     private boolean status;
 
@@ -33,4 +33,5 @@ public class AddContactsResult {
     public void setContacts(Contacts contacts) {
         this.contacts = contacts;
     }
+
 }

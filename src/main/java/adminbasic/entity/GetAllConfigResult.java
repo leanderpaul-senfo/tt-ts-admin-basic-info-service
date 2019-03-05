@@ -1,24 +1,16 @@
-package adminbasic.domin.reuslt;
+package adminbasic.entity;
 
-import adminbasic.domin.bean.TrainType;
+import adminbasic.entity.Config;
 
 import java.util.List;
 
-public class GetAllTrainResult {
+public class GetAllConfigResult {
 
     private boolean status;
 
     private String message;
 
-    private List<TrainType> trainList;
-
-    public List<TrainType> getTrainList() {
-        return trainList;
-    }
-
-    public void setTrainList(List<TrainType> trainList) {
-        this.trainList = trainList;
-    }
+    private List<Config> configs;
 
     public boolean isStatus() {
         return status;
@@ -34,6 +26,14 @@ public class GetAllTrainResult {
 
     public void setMessage(String message) {
         this.message = message;
+    }
+
+    public List<Config> getConfigs() {
+        return configs;
+    }
+
+    public void setConfigs(List<Config> configs) {
+        this.configs = configs;
     }
 
 

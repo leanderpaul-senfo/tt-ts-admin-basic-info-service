@@ -1,14 +1,16 @@
-package adminbasic.domin.reuslt;
+package adminbasic.entity;
 
-import adminbasic.domin.bean.Contacts;
+import adminbasic.entity.PriceConfig;
 
-public class ModifyContactsResult {
+import java.util.List;
+
+public class GetAllPriceResult {
 
     private boolean status;
 
     private String message;
 
-    private Contacts contacts;
+    private List<PriceConfig> priceConfig;
 
     public boolean isStatus() {
         return status;
@@ -26,12 +28,12 @@ public class ModifyContactsResult {
         this.message = message;
     }
 
-    public Contacts getContacts() {
-        return contacts;
+    public List<PriceConfig> getPriceConfig() {
+        return priceConfig;
     }
 
-    public void setContacts(Contacts contacts) {
-        this.contacts = contacts;
+    public void setPriceConfig(List<PriceConfig> priceConfig) {
+        this.priceConfig = priceConfig;
     }
 
 }

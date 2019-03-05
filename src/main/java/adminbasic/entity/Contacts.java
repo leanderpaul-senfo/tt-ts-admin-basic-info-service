@@ -1,4 +1,4 @@
-package adminbasic.domin.bean;
+package adminbasic.entity;
 
 import java.io.Serializable;
 import java.util.UUID;

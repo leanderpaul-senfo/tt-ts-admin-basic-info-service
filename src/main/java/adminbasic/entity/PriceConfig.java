@@ -1,4 +1,4 @@
-package adminbasic.domin.bean;
+package adminbasic.entity;
 
 public class PriceConfig {
 

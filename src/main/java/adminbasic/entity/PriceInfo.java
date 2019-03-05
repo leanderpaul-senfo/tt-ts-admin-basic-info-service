@@ -1,4 +1,4 @@
-package adminbasic.domin.info;
+package adminbasic.entity;
 
 public class PriceInfo {
 
